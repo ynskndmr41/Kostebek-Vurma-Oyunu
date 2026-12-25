@@ -5,9 +5,6 @@ C# Windows Forms (.NET 8) ile yazılmış, SQLite veritabanı kullanan refleks o
 ## Nasıl Çalıştırılır?
 
 **Visual Studio ile:** `KostebekVurmaca.sln` dosyasını açın ve **F5** tuşuna basın.
-(.NET 8 destekli Visual Studio 2022 ve ".NET masaüstü geliştirme" iş yükü gerekir.)
-
-**Komut satırı ile:** Proje klasöründe `dotnet run --project KostebekVurmaca.csproj` yazın.
 
 İlk derlemede NuGet paketleri indirileceği için internet bağlantısı gerekir.
 
@@ -21,7 +18,7 @@ C# Windows Forms (.NET 8) ile yazılmış, SQLite veritabanı kullanan refleks o
 | Köstebeği kaçırmak | -5 puan |
 | Bombaya tıklamak | -10 puan ve -1 can |
 
-Puan 0'ın altına düşmez. Bombaya tıklamamanın cezası yoktur.
+Puan 0'ın altına düşmez.
 
 ## Klasör Düzeni
 
