@@ -1,0 +1,9 @@
+# Visual Studio ve derleme çıktıları
+.vs/
+bin/
+obj/
+*.user
+
+# Program çalışırken oluşan kişisel veriler
+*.db
+skor_raporu.txt
