@@ -181,7 +181,8 @@ namespace KostebekVurmaca
             }
             else if (EkrandaHedefVarMi())
             {
-                // Yanlış kare: 10 puan gider, basılan kare kırmızı olur
+                // Yanlış kare: 1 can ve 10 puan gider, basılan kare kırmızı olur
+                can -= 1;
                 PuanAzalt(10);
                 BilgileriGuncelle();
 
@@ -189,10 +190,17 @@ namespace KostebekVurmaca
                 ButonlariTemizle();
                 tiklanan.BackColor = Color.Red;
 
-                // Timer baştan başlatılır; süresi dolunca kırmızı kare
-                // temizlenir ve yeni hedef çıkar
-                hedefTimer.Stop();
-                hedefTimer.Start();
+                if (can <= 0)
+                {
+                    OyunuBitir("Canın kalmadı!");
+                }
+                else
+                {
+                    // Timer baştan başlatılır; süresi dolunca kırmızı kare
+                    // temizlenir ve yeni hedef çıkar
+                    hedefTimer.Stop();
+                    hedefTimer.Start();
+                }
             }
         }
 

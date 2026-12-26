@@ -15,7 +15,7 @@ C# Windows Forms (.NET 8) ile yazılmış, SQLite veritabanı kullanan refleks o
 | Olay | Sonuç |
 |---|---|
 | Köstebeğe tıklamak | +10 puan |
-| Hedef ekrandayken boş kareye tıklamak | -10 puan, kare kısa süre kırmızı olur |
+| Hedef ekrandayken boş kareye tıklamak | -10 puan ve -1 can, kare kısa süre kırmızı olur |
 | Köstebeği kaçırmak | -10 puan |
 | Bombaya tıklamak | -30 puan ve -1 can |
 
