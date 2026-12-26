@@ -3,7 +3,7 @@ using System.Windows.Forms;
 
 namespace KostebekVurmaca
 {
-    // Form 1: Kullanıcının kayıt olduğu ve giriş yaptığı ekran
+    // Form 1 (Kullanıcının kayıt olduğu ve giriş yaptığı ekran)
     public partial class GirisFormu : Form
     {
         public GirisFormu()
@@ -11,7 +11,7 @@ namespace KostebekVurmaca
             InitializeComponent();
         }
 
-        // Bu metot ne işe yarar? Kutuların boş olup olmadığını kontrol eder.
+        
         private bool AlanlarDoluMu()
         {
             if (txtKullaniciAdi.Text.Trim() == "" || txtSifre.Text == "")
@@ -24,7 +24,7 @@ namespace KostebekVurmaca
             return true;
         }
 
-        // Bu metot ne işe yarar? Kayıt Ol butonuna basılınca yeni kullanıcı ekler.
+        //Kayıt Ol butonuna basılınca yeni kullanıcı eklenir
         private void btnKayitOl_Click(object sender, EventArgs e)
         {
             if (!AlanlarDoluMu())
@@ -46,7 +46,7 @@ namespace KostebekVurmaca
             }
         }
 
-        // Bu metot ne işe yarar? Bilgiler doğruysa ana menüyü açar.
+        // Bilgiler doğru ise ana menüye geçiş kısmı
         private void btnGiris_Click(object sender, EventArgs e)
         {
             if (!AlanlarDoluMu())
@@ -58,7 +58,6 @@ namespace KostebekVurmaca
 
             if (VeritabaniYardimcisi.GirisKontrol(kullaniciAdi, txtSifre.Text))
             {
-                // Kullanıcı adı constructor ile ana menü formuna aktarılır
                 AnaMenuFormu anaMenu = new AnaMenuFormu(kullaniciAdi);
 
                 this.Hide();

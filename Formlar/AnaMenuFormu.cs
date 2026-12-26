@@ -4,13 +4,13 @@ using System.Windows.Forms;
 
 namespace KostebekVurmaca
 {
-    // Form 2: Seviye seçimi, istatistikler ve yardım menüsü
+    // Form 2 (Seviye seçimi, istatistikler ve yardım menüsü)
     public partial class AnaMenuFormu : Form
     {
-        // Giriş yapan kullanıcının adı burada tutulur
+        // giriş yapan kullanıcının adı burada tutulur
         private string aktifKullanici;
 
-        // Bu kısım ne işe yarar? Giriş formundan gelen kullanıcı adını alır.
+        // aktif kullanıcıyı üstte gösterir
         public AnaMenuFormu(string gelenKullaniciAdi)
         {
             InitializeComponent();
@@ -19,7 +19,7 @@ namespace KostebekVurmaca
             lblHosgeldin.Text = "Hoş geldin, " + aktifKullanici + "!";
         }
 
-        // Bu metot ne işe yarar? Seçilen seviyede oyun formunu açar.
+        // seçilen seviyede oyunu açma metodu
         private void OyunuAc(int secilenSeviye)
         {
             // Kullanıcı adı ve seviye oyun formuna aktarılır
@@ -42,7 +42,7 @@ namespace KostebekVurmaca
             OyunuAc(2);
         }
 
-        // Bu metot ne işe yarar? Skorların ve grafiğin olduğu formu açar.
+        // Skorların ve grafiğin olduğu forma geçiş
         private void btnIstatistikler_Click(object sender, EventArgs e)
         {
             IstatistikFormu istatistik = new IstatistikFormu(aktifKullanici);
@@ -52,12 +52,10 @@ namespace KostebekVurmaca
             this.Show();
         }
 
-        // Bu metot ne işe yarar? kurallar.txt dosyasını okuyup ekranda gösterir.
         private void menuNasilOynanir_Click(object sender, EventArgs e)
         {
             string dosyaYolu = Path.Combine(Application.StartupPath, "kurallar.txt");
 
-            // Dosya yoksa önce oluşturulur
             if (!File.Exists(dosyaYolu))
             {
                 KurallarDosyasiOlustur(dosyaYolu);
@@ -71,7 +69,6 @@ namespace KostebekVurmaca
             }
         }
 
-        // Bu metot ne işe yarar? Kurallar dosyasını StreamWriter ile yazar.
         private void KurallarDosyasiOlustur(string dosyaYolu)
         {
             using (StreamWriter yazici = new StreamWriter(dosyaYolu))
@@ -89,7 +86,6 @@ namespace KostebekVurmaca
             }
         }
 
-        // Bu metot ne işe yarar? Programı tamamen kapatır.
         private void btnCikis_Click(object sender, EventArgs e)
         {
             Application.Exit();

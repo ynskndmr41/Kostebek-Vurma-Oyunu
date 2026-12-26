@@ -5,13 +5,13 @@ using System.Windows.Forms;
 
 namespace KostebekVurmaca
 {
-    // Form 4: Skor listesi, grafik ve dosyaya kaydetme
+    // Form 4 (Skor listesi, grafik ve dosyaya kaydetme)
     public partial class IstatistikFormu : Form
     {
         private string aktifKullanici;
         private DataTable skorlar;
 
-        // Bu kısım ne işe yarar? Gelen kullanıcının skorlarını ekrana yükler.
+        // Aktif kullanıcının skorlarını ekrana yükler.
         public IstatistikFormu(string kullaniciAdi)
         {
             InitializeComponent();
@@ -26,7 +26,7 @@ namespace KostebekVurmaca
             GrafikCiz();
         }
 
-        // Bu metot ne işe yarar? Her oyunun puanını sütun grafiğine ekler.
+        // Her oyunun puanını sütun grafiğine ekler.
         private void GrafikCiz()
         {
             chartSkorlar.Series["Puan"].Points.Clear();
@@ -55,11 +55,10 @@ namespace KostebekVurmaca
                 klasor = klasor.Parent;
             }
 
-            // Bulunamazsa programın olduğu klasör kullanılır
             return Application.StartupPath;
         }
 
-        // Bu metot ne işe yarar? Skor geçmişini StreamWriter ile dosyaya yazar.
+        // Skor geçmişini StreamWriter ile dosyaya yazılan kısım
         private void btnDosyayaKaydet_Click(object sender, EventArgs e)
         {
             string dosyaYolu = Path.Combine(ProjeKlasoruBul(), "skor_raporu.txt");
@@ -86,7 +85,6 @@ namespace KostebekVurmaca
                 MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
-        // Bu metot ne işe yarar? Formu kapatıp ana menüye döner.
         private void btnGeriDon_Click(object sender, EventArgs e)
         {
             this.Close();

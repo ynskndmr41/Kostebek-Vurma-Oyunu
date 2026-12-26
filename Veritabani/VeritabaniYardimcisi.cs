@@ -6,15 +6,12 @@ using Microsoft.Data.Sqlite;
 
 namespace KostebekVurmaca
 {
-    // Bu sınıf ne işe yarar? Bütün veritabanı işlemleri burada toplanmıştır.
     public static class VeritabaniYardimcisi
     {
-        // Veritabanı dosyası programın çalıştığı klasörde tutulur
         private static string baglantiCumlesi =
             "Data Source=" + Path.Combine(Application.StartupPath, "oyun_veritabani.db");
 
-        // Bu metot ne işe yarar? Tablolar yoksa oluşturur.
-        public static void VeritabaniHazirla()
+        public static void VeritabaniHazirla() // Tablolar burda
         {
             using (SqliteConnection baglanti = new SqliteConnection(baglantiCumlesi))
             {
@@ -41,14 +38,14 @@ namespace KostebekVurmaca
             }
         }
 
-        // Bu metot ne işe yarar? Yeni kullanıcı ekler. Ad daha önce alınmışsa false döner.
+        // Kullanıcı kaydı varsa false döndürecek
         public static bool KullaniciKaydet(string kullaniciAdi, string sifre)
         {
             using (SqliteConnection baglanti = new SqliteConnection(baglantiCumlesi))
             {
                 baglanti.Open();
 
-                // OR IGNORE: aynı kullanıcı adı varsa hata vermeden kaydı atlar
+                
                 string sorgu = "INSERT OR IGNORE INTO Kullanicilar (KullaniciAdi, Sifre) VALUES (@ad, @sifre)";
 
                 using (SqliteCommand komut = new SqliteCommand(sorgu, baglanti))
@@ -63,7 +60,7 @@ namespace KostebekVurmaca
             }
         }
 
-        // Bu metot ne işe yarar? Kullanıcı adı ve şifre doğruysa true döner.
+        // Kullanıcı adı ve şifre doğruysa true döner.
         public static bool GirisKontrol(string kullaniciAdi, string sifre)
         {
             using (SqliteConnection baglanti = new SqliteConnection(baglantiCumlesi))
@@ -83,7 +80,7 @@ namespace KostebekVurmaca
             }
         }
 
-        // Bu metot ne işe yarar? Oyun bitince skoru tarih ile birlikte kaydeder.
+        // Oyun bitince skoru tarih ile birlikte kaydedilir.
         public static void SkorKaydet(string kullaniciAdi, int seviye, int puan)
         {
             using (SqliteConnection baglanti = new SqliteConnection(baglantiCumlesi))
@@ -103,7 +100,6 @@ namespace KostebekVurmaca
             }
         }
 
-        // Bu metot ne işe yarar? Kullanıcının bütün skorlarını tablo olarak getirir.
         public static DataTable KullaniciSkorlariniGetir(string kullaniciAdi)
         {
             DataTable tablo = new DataTable();
@@ -118,7 +114,6 @@ namespace KostebekVurmaca
                 {
                     komut.Parameters.AddWithValue("@ad", kullaniciAdi);
 
-                    // Okunan satırlar DataTable içine aktarılır
                     using (SqliteDataReader okuyucu = komut.ExecuteReader())
                     {
                         tablo.Load(okuyucu);
