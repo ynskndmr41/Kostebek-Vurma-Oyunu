@@ -109,7 +109,8 @@ namespace KostebekVurmaca
             // lblHosgeldin
             //
             this.lblHosgeldin.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
-            this.lblHosgeldin.Location = new System.Drawing.Point(12, 40);
+            this.lblHosgeldin.BackColor = System.Drawing.Color.Transparent;
+            this.lblHosgeldin.Location = new System.Drawing.Point(60, 48);
             this.lblHosgeldin.Name = "lblHosgeldin";
             this.lblHosgeldin.Size = new System.Drawing.Size(320, 35);
             this.lblHosgeldin.TabIndex = 1;
@@ -118,27 +119,32 @@ namespace KostebekVurmaca
             //
             // btnSeviye1
             //
-            this.btnSeviye1.Location = new System.Drawing.Point(72, 90);
+            this.btnSeviye1.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.btnSeviye1.Location = new System.Drawing.Point(120, 100);
             this.btnSeviye1.Name = "btnSeviye1";
             this.btnSeviye1.Size = new System.Drawing.Size(200, 38);
             this.btnSeviye1.TabIndex = 2;
             this.btnSeviye1.Text = "Seviye 1 (Kolay)";
-            this.btnSeviye1.UseVisualStyleBackColor = true;
+            this.btnSeviye1.BackColor = System.Drawing.Color.LightGreen;
+            this.btnSeviye1.UseVisualStyleBackColor = false;
             this.btnSeviye1.Click += new System.EventHandler(this.btnSeviye1_Click);
             //
             // btnSeviye2
             //
-            this.btnSeviye2.Location = new System.Drawing.Point(72, 136);
+            this.btnSeviye2.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.btnSeviye2.Location = new System.Drawing.Point(120, 146);
             this.btnSeviye2.Name = "btnSeviye2";
             this.btnSeviye2.Size = new System.Drawing.Size(200, 38);
             this.btnSeviye2.TabIndex = 3;
             this.btnSeviye2.Text = "Seviye 2 (Zor)";
-            this.btnSeviye2.UseVisualStyleBackColor = true;
+            this.btnSeviye2.BackColor = System.Drawing.Color.Red;
+            this.btnSeviye2.UseVisualStyleBackColor = false;
             this.btnSeviye2.Click += new System.EventHandler(this.btnSeviye2_Click);
             //
             // btnIstatistikler
             //
-            this.btnIstatistikler.Location = new System.Drawing.Point(72, 182);
+            this.btnIstatistikler.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.btnIstatistikler.Location = new System.Drawing.Point(120, 192);
             this.btnIstatistikler.Name = "btnIstatistikler";
             this.btnIstatistikler.Size = new System.Drawing.Size(200, 38);
             this.btnIstatistikler.TabIndex = 4;
@@ -148,7 +154,8 @@ namespace KostebekVurmaca
             //
             // btnCikis
             //
-            this.btnCikis.Location = new System.Drawing.Point(72, 228);
+            this.btnCikis.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.btnCikis.Location = new System.Drawing.Point(120, 238);
             this.btnCikis.Name = "btnCikis";
             this.btnCikis.Size = new System.Drawing.Size(200, 38);
             this.btnCikis.TabIndex = 5;
@@ -160,7 +167,7 @@ namespace KostebekVurmaca
             //
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(344, 291);
+            this.ClientSize = new System.Drawing.Size(440, 440);
             this.Controls.Add(this.lblHosgeldin);
             this.Controls.Add(this.btnSeviye1);
             this.Controls.Add(this.btnSeviye2);

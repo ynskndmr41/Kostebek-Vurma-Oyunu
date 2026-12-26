@@ -1,4 +1,5 @@
 using System;
+using System.Drawing;
 using System.Data;
 using System.IO;
 using System.Windows.Forms;
@@ -15,6 +16,10 @@ namespace KostebekVurmaca
         public IstatistikFormu(string kullaniciAdi)
         {
             InitializeComponent();
+
+            // Arka plan resmi
+            BackgroundImage = Image.FromFile(Path.Combine(Application.StartupPath, "Resimler", "istatistik.jpg"));
+            BackgroundImageLayout = ImageLayout.Stretch;
 
             aktifKullanici = kullaniciAdi;
             this.Text = "İstatistikler - " + aktifKullanici;

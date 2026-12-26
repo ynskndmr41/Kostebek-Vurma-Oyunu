@@ -32,11 +32,11 @@ namespace KostebekVurmaca
             this.dgvSkorlar.AllowUserToAddRows = false;
             this.dgvSkorlar.AllowUserToDeleteRows = false;
             this.dgvSkorlar.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.dgvSkorlar.Location = new System.Drawing.Point(12, 12);
+            this.dgvSkorlar.Location = new System.Drawing.Point(60, 46);
             this.dgvSkorlar.Name = "dgvSkorlar";
             this.dgvSkorlar.ReadOnly = true;
             this.dgvSkorlar.RowHeadersVisible = false;
-            this.dgvSkorlar.Size = new System.Drawing.Size(560, 160);
+            this.dgvSkorlar.Size = new System.Drawing.Size(560, 150);
             this.dgvSkorlar.TabIndex = 0;
             //
             // chartSkorlar
@@ -46,7 +46,7 @@ namespace KostebekVurmaca
             chartArea1.AxisY.Title = "Puan";
             chartArea1.AxisX.MajorGrid.Enabled = false;
             this.chartSkorlar.ChartAreas.Add(chartArea1);
-            this.chartSkorlar.Location = new System.Drawing.Point(12, 182);
+            this.chartSkorlar.Location = new System.Drawing.Point(60, 204);
             this.chartSkorlar.Name = "chartSkorlar";
             series1.ChartArea = "ChartArea1";
             series1.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Column;
@@ -54,12 +54,12 @@ namespace KostebekVurmaca
             series1.IsXValueIndexed = true;
             series1.Name = "Puan";
             this.chartSkorlar.Series.Add(series1);
-            this.chartSkorlar.Size = new System.Drawing.Size(560, 230);
+            this.chartSkorlar.Size = new System.Drawing.Size(560, 208);
             this.chartSkorlar.TabIndex = 1;
             //
             // btnDosyayaKaydet
             //
-            this.btnDosyayaKaydet.Location = new System.Drawing.Point(12, 422);
+            this.btnDosyayaKaydet.Location = new System.Drawing.Point(60, 426);
             this.btnDosyayaKaydet.Name = "btnDosyayaKaydet";
             this.btnDosyayaKaydet.Size = new System.Drawing.Size(150, 32);
             this.btnDosyayaKaydet.TabIndex = 2;
@@ -69,7 +69,7 @@ namespace KostebekVurmaca
             //
             // btnGeriDon
             //
-            this.btnGeriDon.Location = new System.Drawing.Point(472, 422);
+            this.btnGeriDon.Location = new System.Drawing.Point(440, 426);
             this.btnGeriDon.Name = "btnGeriDon";
             this.btnGeriDon.Size = new System.Drawing.Size(100, 32);
             this.btnGeriDon.TabIndex = 3;
@@ -81,7 +81,7 @@ namespace KostebekVurmaca
             //
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(584, 466);
+            this.ClientSize = new System.Drawing.Size(680, 510);
             this.Controls.Add(this.dgvSkorlar);
             this.Controls.Add(this.chartSkorlar);
             this.Controls.Add(this.btnDosyayaKaydet);

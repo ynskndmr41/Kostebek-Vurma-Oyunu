@@ -1,4 +1,5 @@
 using System;
+using System.IO;
 using System.Drawing;
 using System.Windows.Forms;
 
@@ -24,6 +25,10 @@ namespace KostebekVurmaca
         public OyunFormu(string kullaniciAdi, int seviye)
         {
             InitializeComponent();
+
+            // Arka plan resmi
+            BackgroundImage = Image.FromFile(Path.Combine(Application.StartupPath, "Resimler", "oyun.jpg"));
+            BackgroundImageLayout = ImageLayout.Stretch;
 
             aktifKullanici = kullaniciAdi;
             aktifSeviye = seviye;

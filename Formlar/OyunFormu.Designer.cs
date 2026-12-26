@@ -40,6 +40,7 @@ namespace KostebekVurmaca
             // lblOyuncu
             //
             this.lblOyuncu.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.lblOyuncu.BackColor = System.Drawing.Color.Transparent;
             this.lblOyuncu.Location = new System.Drawing.Point(12, 12);
             this.lblOyuncu.Name = "lblOyuncu";
             this.lblOyuncu.Size = new System.Drawing.Size(180, 25);
@@ -49,6 +50,7 @@ namespace KostebekVurmaca
             // lblSeviye
             //
             this.lblSeviye.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.lblSeviye.BackColor = System.Drawing.Color.Transparent;
             this.lblSeviye.Location = new System.Drawing.Point(200, 12);
             this.lblSeviye.Name = "lblSeviye";
             this.lblSeviye.Size = new System.Drawing.Size(140, 25);
@@ -58,6 +60,7 @@ namespace KostebekVurmaca
             // lblPuan
             //
             this.lblPuan.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.lblPuan.BackColor = System.Drawing.Color.Transparent;
             this.lblPuan.Location = new System.Drawing.Point(12, 40);
             this.lblPuan.Name = "lblPuan";
             this.lblPuan.Size = new System.Drawing.Size(100, 25);
@@ -67,6 +70,7 @@ namespace KostebekVurmaca
             // lblCan
             //
             this.lblCan.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.lblCan.BackColor = System.Drawing.Color.Transparent;
             this.lblCan.Location = new System.Drawing.Point(125, 40);
             this.lblCan.Name = "lblCan";
             this.lblCan.Size = new System.Drawing.Size(100, 25);
@@ -76,6 +80,7 @@ namespace KostebekVurmaca
             // lblSure
             //
             this.lblSure.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.lblSure.BackColor = System.Drawing.Color.Transparent;
             this.lblSure.Location = new System.Drawing.Point(238, 40);
             this.lblSure.Name = "lblSure";
             this.lblSure.Size = new System.Drawing.Size(100, 25);
@@ -205,7 +210,7 @@ namespace KostebekVurmaca
             //
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(344, 437);
+            this.ClientSize = new System.Drawing.Size(344, 460);
             this.Controls.Add(this.lblOyuncu);
             this.Controls.Add(this.lblSeviye);
             this.Controls.Add(this.lblPuan);

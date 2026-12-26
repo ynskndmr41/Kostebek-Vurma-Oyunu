@@ -1,4 +1,5 @@
 using System;
+using System.Drawing;
 using System.IO;
 using System.Windows.Forms;
 
@@ -14,6 +15,10 @@ namespace KostebekVurmaca
         public AnaMenuFormu(string gelenKullaniciAdi)
         {
             InitializeComponent();
+
+            // Arka plan resmi
+            BackgroundImage = Image.FromFile(Path.Combine(Application.StartupPath, "Resimler", "anamenu.jpg"));
+            BackgroundImageLayout = ImageLayout.Stretch;
 
             aktifKullanici = gelenKullaniciAdi;
             lblHosgeldin.Text = "Hoş geldin, " + aktifKullanici + "!";
@@ -77,9 +82,10 @@ namespace KostebekVurmaca
                 yazici.WriteLine();
                 yazici.WriteLine("1. Başlat butonuna basınca 30 saniyelik süre başlar.");
                 yazici.WriteLine("2. Yeşil butona (KOSTEBEK) tıklarsan 10 puan kazanırsın.");
-                yazici.WriteLine("3. Kırmızı butona (BOMBA) tıklarsan 1 can ve 10 puan kaybedersin.");
-                yazici.WriteLine("4. Köstebeği kaçırırsan 5 puan kaybedersin. Puan 0'ın altına düşmez.");
-                yazici.WriteLine("5. 3 canın biterse veya süre dolarsa oyun sona erer.");
+                yazici.WriteLine("3. Kırmızı butona (BOMBA) tıklarsan 1 can ve 30 puan kaybedersin.");
+                yazici.WriteLine("4. Ekranda hedef varken boş butona tıklarsan 1 can ve 10 puan kaybedersin; kare kırmızı olur, kısa bir beklemeden sonra oyun devam eder.");
+                yazici.WriteLine("5. Köstebeği kaçırırsan 10 puan kaybedersin. Puan 0'ın altına düşmez.");
+                yazici.WriteLine("6. 3 canın biterse veya süre dolarsa oyun sona erer.");
                 yazici.WriteLine();
                 yazici.WriteLine("Seviye 1 (Kolay): Hedef her 1 saniyede değişir, bomba yoktur.");
                 yazici.WriteLine("Seviye 2 (Zor): Hedef her 0,6 saniyede değişir, %25 ihtimalle bomba çıkar.");

@@ -1,4 +1,6 @@
 using System;
+using System.IO;
+using System.Drawing;
 using System.Windows.Forms;
 
 namespace KostebekVurmaca
@@ -9,6 +11,10 @@ namespace KostebekVurmaca
         public GirisFormu()
         {
             InitializeComponent();
+
+            // Arka plan resmi
+            BackgroundImage = Image.FromFile(Path.Combine(Application.StartupPath, "Resimler", "giris.jpg"));
+            BackgroundImageLayout = ImageLayout.Stretch;
         }
 
         

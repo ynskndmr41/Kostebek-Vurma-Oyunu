@@ -29,6 +29,7 @@ namespace KostebekVurmaca
             // lblBaslik
             //
             this.lblBaslik.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold);
+            this.lblBaslik.Visible = false;
             this.lblBaslik.Location = new System.Drawing.Point(12, 20);
             this.lblBaslik.Name = "lblBaslik";
             this.lblBaslik.Size = new System.Drawing.Size(320, 35);
@@ -39,14 +40,15 @@ namespace KostebekVurmaca
             // lblKullaniciAdi
             //
             this.lblKullaniciAdi.AutoSize = true;
-            this.lblKullaniciAdi.Location = new System.Drawing.Point(40, 83);
+            this.lblKullaniciAdi.BackColor = System.Drawing.Color.Transparent;
+            this.lblKullaniciAdi.Location = new System.Drawing.Point(150, 157);
             this.lblKullaniciAdi.Name = "lblKullaniciAdi";
             this.lblKullaniciAdi.TabIndex = 1;
             this.lblKullaniciAdi.Text = "Kullanıcı Adı:";
             //
             // txtKullaniciAdi
             //
-            this.txtKullaniciAdi.Location = new System.Drawing.Point(140, 80);
+            this.txtKullaniciAdi.Location = new System.Drawing.Point(260, 154);
             this.txtKullaniciAdi.MaxLength = 20;
             this.txtKullaniciAdi.Name = "txtKullaniciAdi";
             this.txtKullaniciAdi.Size = new System.Drawing.Size(160, 23);
@@ -55,14 +57,15 @@ namespace KostebekVurmaca
             // lblSifre
             //
             this.lblSifre.AutoSize = true;
-            this.lblSifre.Location = new System.Drawing.Point(40, 118);
+            this.lblSifre.BackColor = System.Drawing.Color.Transparent;
+            this.lblSifre.Location = new System.Drawing.Point(150, 188);
             this.lblSifre.Name = "lblSifre";
             this.lblSifre.TabIndex = 3;
             this.lblSifre.Text = "Şifre:";
             //
             // txtSifre
             //
-            this.txtSifre.Location = new System.Drawing.Point(140, 115);
+            this.txtSifre.Location = new System.Drawing.Point(260, 185);
             this.txtSifre.MaxLength = 20;
             this.txtSifre.Name = "txtSifre";
             this.txtSifre.PasswordChar = '*';
@@ -71,9 +74,9 @@ namespace KostebekVurmaca
             //
             // btnGiris
             //
-            this.btnGiris.Location = new System.Drawing.Point(140, 160);
+            this.btnGiris.Location = new System.Drawing.Point(170, 232);
             this.btnGiris.Name = "btnGiris";
-            this.btnGiris.Size = new System.Drawing.Size(75, 32);
+            this.btnGiris.Size = new System.Drawing.Size(100, 34);
             this.btnGiris.TabIndex = 5;
             this.btnGiris.Text = "Giriş";
             this.btnGiris.UseVisualStyleBackColor = true;
@@ -81,9 +84,9 @@ namespace KostebekVurmaca
             //
             // btnKayitOl
             //
-            this.btnKayitOl.Location = new System.Drawing.Point(225, 160);
+            this.btnKayitOl.Location = new System.Drawing.Point(290, 232);
             this.btnKayitOl.Name = "btnKayitOl";
-            this.btnKayitOl.Size = new System.Drawing.Size(75, 32);
+            this.btnKayitOl.Size = new System.Drawing.Size(100, 34);
             this.btnKayitOl.TabIndex = 6;
             this.btnKayitOl.Text = "Kayıt Ol";
             this.btnKayitOl.UseVisualStyleBackColor = true;
@@ -94,7 +97,7 @@ namespace KostebekVurmaca
             this.AcceptButton = this.btnGiris;
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(344, 221);
+            this.ClientSize = new System.Drawing.Size(560, 420);
             this.Controls.Add(this.lblBaslik);
             this.Controls.Add(this.lblKullaniciAdi);
             this.Controls.Add(this.txtKullaniciAdi);
